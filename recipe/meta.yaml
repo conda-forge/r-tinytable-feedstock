@@ -3,7 +3,7 @@
 
 package:
   name: r-tinytable
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 070241746286adf4ed4cd59a1da702dbaaea1f43a8e9d38d108428bce8e410d8
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
